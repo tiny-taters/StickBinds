@@ -1,0 +1,8 @@
+{
+  "Author": "another-tater",
+  "Name": "StickBinds",
+  "Punchline": "Different L3 / R3 macros for each job.",
+  "Description": "Rewrites individual macros 98 and 99 (the ones the game puts on R3 / L3) whenever your job changes, using a per-job table you edit with /stickbinds.",
+  "ApplicableVersion": "any",
+  "Tags": ["macro", "controller", "job"]
+}
