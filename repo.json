@@ -10,6 +10,7 @@
     "Tags": ["macro", "controller", "job"],
     "DalamudApiLevel": 15,
     "RepoUrl": "https://github.com/tiny-taters/StickBinds",
+    "IconUrl": "https://raw.githubusercontent.com/tiny-taters/StickBinds/main/icon.png",
     "LastUpdate": 1797653029,
     "DownloadLinkInstall": "https://github.com/tiny-taters/StickBinds/raw/main/latest.zip",
     "DownloadLinkUpdate": "https://github.com/tiny-taters/StickBinds/raw/main/latest.zip",
